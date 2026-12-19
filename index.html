@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chez Gaby – Friterie à Namur</title>
+<meta name="claude:search" content="Site vitrine de démonstration pour une friterie belge à Namur. On y voit la carte avec les prix, l'adresse, les horaires et le numéro pour commander. Style affiche de fritkot jaune, rouge et noir avec un grand cornet de frites dessiné.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--y:#ffc72c;--r:#d62828;--k:#1a1410;--bg:light-dark(#fffaf0,#14100c);--ink:light-dark(#1a1410,#f6efe2);--card:light-dark(#fff,#211a14);--line:light-dark(#eadfca,#3a2f25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,5vw,46px)}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--r);color:#fff;font-weight:700;text-decoration:none;font-size:17px}
+.btn.alt{background:transparent;color:var(--k);border:2px solid var(--k)}
+.btn:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--k);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Bowlby One",sans-serif;font-weight:400;font-size:22px;color:var(--y)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:600;padding:10px 0;display:inline-block}
+nav ul a:hover{color:var(--y)}
+@media(max-width:560px){nav ul{gap:14px;font-size:15px}}
+</style>
+<nav><div class="w"><b>Chez Gaby 2</b><ul><li><a href="#carte">La carte</a></li><li><a href="#adresses">Adresses</a></li><li><a href="#horaires">Horaires</a></li></ul></div></nav>
+
+<style>
+.hero{background:var(--y);color:var(--k);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;padding-block:48px}
+.hero h1{font-size:clamp(42px,8vw,86px)}
+.hero h1 span{display:block;color:var(--r)}
+.hero p{font-size:19px;max-width:30ch;margin:18px 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:auto;max-height:440px}
+.tag{display:inline-block;background:var(--k);color:var(--y);font-weight:700;font-size:14px;padding:6px 12px;border-radius:6px;margin-bottom:18px}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr;padding-block:32px 8px}.hero svg{max-height:300px}}
+</style>
+<header class="hero"><div class="w">
+ <div>
+  <span class="tag">Passage de la Gare, face à la gare de Namur</span>
+  <h1>La frite coupée <span>à la main.</span></h1>
+  <p>Ici, les pommes de terre sont épluchées et coupées sur place. Frites, mitraillettes et 23 sauces, sur place ou à emporter.</p>
+  <div class="cta"><a class="btn" href="tel:+32478407667">Appeler : 0478 40 76 67</a><a class="btn alt" href="https://www.chez-gaby-2-namur.be/">Commander en ligne</a></div>
+ </div>
+ <svg viewBox="0 0 400 420" role="img" aria-label="Cornet de frites avec une sauce mayonnaise">
+  <g stroke="#1a1410" stroke-width="4" stroke-linejoin="round">
+   <rect x="128" y="40" width="26" height="170" rx="6" fill="#f6b21b" transform="rotate(-14 141 125)"/>
+   <rect x="166" y="22" width="26" height="190" rx="6" fill="#fbd35a" transform="rotate(-5 179 117)"/>
+   <rect x="204" y="18" width="26" height="194" rx="6" fill="#f6b21b" transform="rotate(4 217 115)"/>
+   <rect x="240" y="34" width="26" height="176" rx="6" fill="#fbd35a" transform="rotate(13 253 122)"/>
+   <rect x="148" y="70" width="24" height="150" rx="6" fill="#fbd35a" transform="rotate(-9 160 145)"/>
+   <rect x="222" y="60" width="24" height="156" rx="6" fill="#fbd35a" transform="rotate(8 234 138)"/>
+   <rect x="186" y="58" width="24" height="160" rx="6" fill="#f6b21b"/>
+   <path d="M168 150 q30 -40 70 -6 q14 14 -6 22 q-30 10 -64 0 q-14 -6 0 -16z" fill="#fff8e1"/>
+   <path d="M96 170 H304 L262 404 H138 Z" fill="#d62828"/>
+   <path d="M96 170 H304 L298 204 H102 Z" fill="#fff"/>
+  </g>
+  <text x="200" y="300" text-anchor="middle" font-family="Bowlby One,Impact,sans-serif" font-size="40" fill="#ffc72c">GABY</text>
+  <text x="200" y="336" text-anchor="middle" font-family="Work Sans,sans-serif" font-weight="700" font-size="16" fill="#fff">NAMUR</text>
+ </svg>
+</div></header>
+
+<style>
+.facts{background:var(--k);color:#fff}
+.facts .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-block:28px}
+.facts b{display:block;font-family:"Bowlby One",sans-serif;font-weight:400;font-size:24px;color:var(--y);line-height:1.1}
+.facts span{font-size:15px;opacity:.85}
+@media(max-width:640px){.facts .w{grid-template-columns:1fr;gap:14px}}
+</style>
+<section class="facts"><div class="w">
+ <div><b>Épluchées à la main</b><span>Des vraies pommes de terre, coupées sur place.</span></div>
+ <div><b>Meilleure frite de Namur</b><span>Diplôme de La Meuse pour la maison Chez Gaby.</span></div>
+ <div><b>23 sauces</b><span>De la mayonnaise à la Hannibal, 1 € la sauce.</span></div>
+</div></section>
+
+<style>
+#carte{padding:64px 0}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:28px}
+.col{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px}
+.col h3{font-size:22px;color:var(--r);margin-bottom:10px}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.col li:last-child{border:0}
+.col li i{font-style:normal;opacity:.6;white-space:nowrap}
+.note{font-size:13px;opacity:.7;margin-top:14px}
+</style>
+<section id="carte"><div class="w">
+ <h2>La carte</h2>
+ <p>Sur place, à emporter, ou livré via Takeaway.</p>
+ <div class="menu" id="menu"></div>
+ <p class="note">Prix de la carte en ligne de Chez Gaby 2, décembre 2026.</p>
+</div></section>
+
+<style>
+#adresses{background:var(--y);color:var(--k);padding:64px 0}
+.shops{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:26px}
+.shop{background:#fff;border:3px solid var(--k);border-radius:14px;padding:22px}
+.shop h3{font-size:24px}
+.shop p{margin:8px 0 0}
+.shop.main{background:var(--k);color:#fff}
+.shop.main h3{color:var(--y)}
+</style>
+<section id="adresses"><div class="w">
+ <h2>Où nous trouver</h2>
+ <div class="shops">
+  <div class="shop main"><h3>Chez Gaby 2</h3><p>Passage de la Gare 13<br>5000 Namur</p><p>À deux pas de la gare de Namur.</p><p><a href="tel:+32478407667">0478 40 76 67</a></p></div>
+  <div class="shop"><h3>En train ou en bus</h3><p>La friterie est dans la galerie, juste en face de la gare.</p></div>
+  <div class="shop"><h3>En voiture</h3><p>Stationnement gratuit dans les rues autour, mais il faut parfois chercher un peu.</p></div>
+ </div>
+</div></section>
+
+<style>
+#horaires{padding:64px 0}
+#horaires .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.hours{list-style:none;margin:0;padding:0;font-size:18px}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:2px solid var(--line)}
+.hours li.now{color:var(--r);font-weight:700}
+.pay{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px}
+.pay p{margin:8px 0}
+@media(max-width:760px){#horaires .w{grid-template-columns:1fr}}
+</style>
+<section id="horaires"><div class="w">
+ <div><h2>Horaires</h2><p>Chez Gaby 2, Passage de la Gare</p><ul class="hours" id="hours"></ul></div>
+ <div class="pay"><h3 style="font-size:22px">Bon à savoir</h3>
+  <p>Sur place ou à emporter. Livraison à domicile via Takeaway.</p>
+  <p>Paiement en cash, carte ou sans contact.</p>
+  <p>Le samedi soir, c'est le rush : commandez à l'avance.</p>
+  <a class="btn" href="tel:+32478407667" style="margin-top:10px">0478 40 76 67</a>
+ </div>
+</div></section>
+
+<style>
+footer{background:var(--k);color:#fff;padding:34px 0;font-size:15px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{font-family:"Bowlby One",sans-serif;font-weight:400;color:var(--y);font-size:22px}
+</style>
+<footer><div class="w"><div><b>Chez Gaby 2</b><br>Friterie à Namur</div><div>Passage de la Gare 13, 5000 Namur<br>0478 40 76 67</div></div></footer>
+
+<script>
+{
+const menu=[
+ ["Frites",[["Portion moyenne","4,00 €"],["Grande portion","4,50 €"],["Pain frites","5,00 €"]]],
+ ["Mitraillettes",[["Fricadelle","10,00 €"],["Boulette","10,00 €"],["Mexicanos","10,00 €"],["Poulycroc","10,00 €"],["Brochette grizzly","10,00 €"],["Brochette de pilons","8,00 €"],["Brochette boeuf","8,00 €"],["Brochette de poisson","6,50 €"],["Croquette de fromage","11,50 €"]]],
+ ["Hamburgers",[["Hamburger","5,00 €"],["Cheeseburger","5,50 €"],["Hamburger frites","9,50 €"],["Cheeseburger frites","9,30 €"],["Double hamburger frites","11,00 €"],["Double hamburger 2 fromages, frites","12,50 €"]]],
+ ["Viandes",[["Fricadelle","3,50 €"],["Viandelle","3,50 €"],["Poulycroc","3,00 €"],["Mexicanos","4,00 €"],["Boulette chaude","4,50 €"],["Cervelas chaud","4,50 €"],["Chicken dips","4,50 €"],["Brochette ardennaise","5,00 €"],["Croquette de fromage","2,50 €"]]],
+ ["Sauces · 1,00 €",["Mayonnaise","Andalouse","Samouraï","Américaine douce","Américaine forte","Tartare","Riche","Hannibal","Brasil","Bicky","Pili pili","Curry oignon","Poivre","Cocktail","Ail","Barbecue","Hawaï","Giant","Salsa diable","Tomate grec","Moutarde","Ketchup","Curry ketchup"].map(n=>[n,""])],
+ ["Boissons · 2,50 €",["Coca-Cola","Coca-Cola Zero","Coca-Cola Light","Fanta Orange","Fanta Exotic","Sprite","Ice Tea","Ice Tea pêche","Tropico","Eau"].map(n=>[n,""])]
+];
+
+document.getElementById('menu').innerHTML=menu.map(([t,items])=>`<div class="col"><h3>${t}</h3><ul>${items.map(([n,p])=>`<li><span>${n}</span><i>${p}</i></li>`).join('')}</ul></div>`).join('');
+const days=["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
+const today=(new Date().getDay()+6)%7;
+document.getElementById('hours').innerHTML=days.map((d,i)=>`<li class="${i===today?'now':''}"><span>${d}</span><span>${i===6?'11h – 21h':'11h – 22h'}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
